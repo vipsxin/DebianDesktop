@@ -1,7 +1,7 @@
 # DebianDesktop
  Debian Desktop Manager（XFCE 专用版）
  ```
- bash <(curl -fsSL https://raw.githubusercontent.com/vipsxin/debiandesktop/main/install.sh)
+ bash <(curl -fsSL https://raw.githubusercontent.com/vipsxin/DebianDesktop/main/install.sh)
  ```
  ======================================
      Debian Desktop Manager
